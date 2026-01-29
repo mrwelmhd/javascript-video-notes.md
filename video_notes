@@ -1,0 +1,152 @@
+JavaScript 
+# JavaScript Video Notes
+
+## Video 1: What is JavaScript?
+- In this video,three questions were answered: What is JavaScript, Why should we learn it and Where can it be used.
+  
+## Video 2: Running JavaScript:Browser or server ?
+- difference between client vs server or in other words web browser vs web services.
+
+## Video 3: Building your toolbox
+- tools needed to code with JavaScript smoothly.
+
+  ## Video 4: Demo:Building your toolbox
+- Demo of how to install the tools needed to work with JavaScript.
+  
+## Video 5: Creating your first application
+-  how to create a new application and basic expressions overview.
+  
+## Video 6: Comments
+- Notes written in code that help explain it, but do not run.
+
+## Video 7: Demo: comments
+- This demon shows how comments are readable by developers but ignored during execution.
+  
+## Video 8:Declaring variables 
+- Variables store information and are a basic part of programming.
+
+## Video 9: Demo: declaring variables 
+- The correct use of variables and how much it impacts our code if written incorrectly.
+
+## Video 10:Working with strings 
+-How to join textual elements in the web using + operator.
+  
+## Video 11: Demo: Working with strings 
+- Demo on how to join strings correctly.
+
+## Video 12: Using template literals to format strings
+- Syntax that makes strings easier to format and read.
+
+## Video 13:Demo:Using template literals to format strings
+- Demo for template literals.
+
+## Video 14:Data types in JavaScript
+- the different data types used in JavaScript to store values.
+  
+## Video 15: Demo:Data types in JavaScript
+- Demo of the different data types used in JavaScript.
+
+## Video 16:Math in JavaScript
+- All the operations that can be done in JavaScript.
+
+## Video 17:Demo :Math in JavaScript
+- Demonstration on how to apply those operations in our code.
+
+## Video 18: Converting Strings to numbers
+- Converting text values so the computer can do math with them.
+  
+## Video 19:Demo: Converting Strings to numbers
+- Demo on how to Cast a string into a number.
+
+## Video 20: Handling erros with try/catch/finally
+- Shows how to handle errors in JavaScript.
+
+## Video 21:Demo:Handling erros with try/catch/finally
+- Illustrates JavaScript error handling techniques.
+
+## Video 22:Dates
+-Managing dates and time using JavaScript.
+  
+## Video 23:Demo: Dates
+- Managing dates JavaScript.
+
+## Video 24:Boolean logic with if statements
+- Decision making in code is built around if statements.
+
+## Video 25:Demo:Boolean logic with if statements
+- test if statements in examples.
+
+## Video 26:Boolean logic with switch and other syntax
+- Switch statement and other syntax.
+  
+## Video 27: Demo:Boolean logic with switch and other syntax
+- shows switch statement in practical code.
+
+## Video 28:   Creating arrays
+- How to create a collection of values.
+
+## Video 29:Demo :  Creating arrays
+- How to group values using arrays
+  
+## Video 30:Populating arrays 
+- create an array with data in one statment.
+
+## Video 31:Demo:Populating arrays 
+- Create an array and populate it with data in a single statement.
+
+## Video 32: Array methods
+- Perform operations on arrays to modify, access, or rearrange their elements.
+
+## Video 33:Demo:Array methods
+-Handle arrays by adding, removing, or transforming data.
+  
+## Video 34:loops 
+-Execute some block of code multiple times. 
+
+## Video 35: Demo:loops 
+- Demo on how to manupilate loops in code.
+
+## Video 36:Functions
+- a block that executes a routine task using a series of instructions.
+
+## Video 37: Demo: Functions
+- A set of instructions that performs a specific routine task.
+  
+## Video 38: Arrow and anonymous functions
+- A fat arrow function is declared using an equal sign immediately followed by a greater than sign.
+
+## Video 39:Demo: Arrow abd anonymous functions
+- how to define a fat arrow function using the => syntax, highlighting how the equal sign and greater-than sign work together to create a concise function.
+
+## Video 40: JavaScript object Rotation(JSON)
+- Lightweight data exchange format that is language independent and user readable.
+
+## Video 41:Demo:  JavaScript object Rotation(JSON) 
+- How to read and write JSON using examples.
+
+## Video 42:Objects in JavaScript
+- Objects in JavaScript are collections of key value pairs used to store and organize related data and functions.
+
+## Video 43:Demo: Objects in JavaScript
+- create a JavaScript object to store related information and show how to access or modify its properties and methods.
+  
+## Video 44:Promises for long running operations
+- A Promise lets you work with results of operations that take time to complete, without blocking the rest of your code.
+
+## Video 45:Demo:Promises for long running operations
+- simulate a long-running task and show how to handle its result once it completes.
+
+## Video 46:Async/await for managing promises 
+- syntax that allows you to write asynchronous code in a way that looks and behaves like synchronous code, making it easier to work with Promises
+
+## Video 47:Demo: Async/await for managing promises
+- manage Promises, showing how to wait for asynchronous tasks to complete in a clear way.
+  
+## Video 48:package management  
+- Package management is the process of installing, updating, configuring, and managing libraries or modules that your project depends on.
+
+## Video 49: Demo: package management  
+- use a package manager to install and manage libraries, showing how it simplifies adding functionality to a project without writing everything from scratch.
+  
+## Video 50: Next steps
+-Next steps 
